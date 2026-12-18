@@ -184,14 +184,14 @@
 
   <!-- Navigation Bar (Clean Typography-First, không lạm dụng icon) -->
   <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-warm-200 transition-all">
-    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between" aria-label="Menu chính">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 xl:px-0 h-16 flex items-center justify-between gap-4" aria-label="Menu chính">
       <!-- Logo -->
-      <div class="flex items-center gap-3">
-        <a href="/" class="flex items-center gap-2.5 group">
-          <div class="w-9 h-9 rounded-xl bg-brand-600 flex items-center justify-center text-white shadow-sm group-hover:bg-brand-700 transition">
+      <div class="flex items-center gap-3 shrink-0">
+        <a href="/" class="flex items-center gap-2.5 group whitespace-nowrap">
+          <div class="w-9 h-9 rounded-xl bg-brand-600 flex items-center justify-center text-white shadow-sm group-hover:bg-brand-700 transition shrink-0">
             <i class="fa-solid fa-file-signature text-base"></i>
           </div>
-          <div>
+          <div class="whitespace-nowrap">
             <span class="font-display text-xl font-extrabold tracking-tight text-warm-900">Office<span class="text-brand-600">Format</span></span>
             <span class="block text-[10px] font-semibold text-warm-700 tracking-wider">Chuẩn Thể Thức Công Vụ</span>
           </div>
@@ -199,28 +199,28 @@
       </div>
 
       <!-- Desktop Navigation Links (Typography sạch, trật tự) -->
-      <div class="hidden md:flex items-center gap-7 text-sm font-semibold text-warm-800">
-        <a href="#officeformat" class="hover:text-brand-600 transition">Giới Thiệu</a>
-        <a href="#lich-tuan" class="text-brand-700 hover:text-brand-600 font-bold transition flex items-center gap-1.5">
+      <div class="hidden xl:flex items-center gap-6 text-sm font-semibold text-warm-800 whitespace-nowrap">
+        <a href="#officeformat" class="hover:text-brand-600 transition whitespace-nowrap">Giới Thiệu</a>
+        <a href="#lich-tuan" class="text-brand-700 hover:text-brand-600 font-bold transition flex items-center gap-1.5 whitespace-nowrap shrink-0">
           <span>Lịch Công Tác Tuần</span>
           <span class="px-1.5 py-0.2 text-[10px] bg-brand-100 text-brand-800 rounded font-bold">Online</span>
         </a>
-        <a href="#tinh-nang" class="hover:text-brand-600 transition">Tính Năng</a>
-        <a href="#ky-so" class="hover:text-brand-600 transition flex items-center gap-1.5" title="Kho phần mềm & Driver ký số đồng bộ từ Google Drive">
+        <a href="#tinh-nang" class="hover:text-brand-600 transition whitespace-nowrap">Tính Năng</a>
+        <a href="#ky-so" class="hover:text-brand-600 transition flex items-center gap-1.5 whitespace-nowrap shrink-0" title="Kho phần mềm & Driver ký số đồng bộ từ Google Drive">
           <i class="fa-brands fa-google-drive text-emerald-600 text-xs"></i>
           <span>Kho Phần Mềm & Ký Số</span>
         </a>
-        <a href="#huong-dan" class="hover:text-brand-600 transition">Hướng Dẫn</a>
-        <a href="#faq" class="hover:text-brand-600 transition">Hỏi Đáp</a>
+        <a href="#huong-dan" class="hover:text-brand-600 transition whitespace-nowrap">Hướng Dẫn</a>
+        <a href="#faq" class="hover:text-brand-600 transition whitespace-nowrap">Hỏi Đáp</a>
       </div>
 
       <!-- Action Buttons (Rõ ràng phân cấp Primary / Secondary) -->
-      <div class="flex items-center gap-2.5">
-        <a href="/lich-tuan" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-warm-100 hover:bg-brand-50 text-brand-700 border border-brand-200/80 hover:border-brand-400 font-semibold text-xs transition" title="Mở ứng dụng tạo lịch công tác tuần trực tuyến">
+      <div class="flex items-center gap-2.5 shrink-0">
+        <a href="/lich-tuan" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-warm-100 hover:bg-brand-50 text-brand-700 border border-brand-200/80 hover:border-brand-400 font-semibold text-xs transition whitespace-nowrap shrink-0" title="Mở ứng dụng tạo lịch công tác tuần trực tuyến">
           <i class="fa-solid fa-calendar-check text-[11px]"></i>
           <span>Tạo Lịch Tuần</span>
         </a>
-        <a href="downloads/OfficeFormat-1.0-Setup.exe" download="OfficeFormat-1.0-Setup.exe" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-semibold text-xs shadow-sm transition active:scale-95">
+        <a href="downloads/OfficeFormat-1.0-Setup.exe" download="OfficeFormat-1.0-Setup.exe" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-semibold text-xs shadow-sm transition active:scale-95 whitespace-nowrap shrink-0">
           <i class="fa-solid fa-download text-[11px]"></i>
           <span>Tải Add-in Word</span>
         </a>
